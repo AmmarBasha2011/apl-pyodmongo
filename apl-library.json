@@ -3,7 +3,7 @@
  "package": "pyodmongo",
  "version": "1.0.0",
  "title": "مكتبة pyodmongo للغة APL",
- "description": "مكتبة pyodmongo للغة APL. كلمات عربية للغة APL تلف حزمة pyodmongo.",
+ "description": "نمذجة مستندات MongoDB بأسماء عربية: الاستعلامات والمرشّحات.",
  "entry": "pyodmongo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
